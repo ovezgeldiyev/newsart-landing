@@ -1,0 +1,160 @@
+.footer {
+  &__inner {
+    padding: 40px 32px;
+    border-radius: 12px;
+    background: rgba($color: #000, $alpha: 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  &__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 128px;
+    opacity: 0.4;
+    @include transition;
+    &:hover {
+      opacity: 1;
+    }
+    img {
+      width: 100%;
+    }
+  }
+  &__general {
+    display: flex;
+    align-items: center;
+    &-link {
+      display: block;
+      margin-left: 20px;
+      padding: 7px 16px 9px;
+      background: #ffffff;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0.03em;
+      color: rgba($color: #000000, $alpha: 0.4);
+
+      @include transition;
+      &:hover {
+        color: $black;
+      }
+    }
+  }
+  &__action {
+    display: flex;
+    align-items: center;
+    a {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0.03em;
+      text-transform: capitalize;
+      color: rgba($color: #000000, $alpha: 0.4);
+      display: block;
+      margin-left: 64px;
+      @include transition;
+      &:hover {
+        color: $black;
+      }
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+  }
+  &__socials {
+    display: flex;
+    align-items: center;
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      @include transition;
+      color: rgba($color: #000000, $alpha: 0.4);
+      border-radius: 50%;
+      margin-left: 8px;
+      background: $white;
+      &:hover {
+        background: $black;
+        color: $white;
+      }
+      svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+  &__base {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0 60px;
+    p {
+      opacity: .5;
+      a {
+        font-weight: 700;
+      }
+    }
+  }
+}
+// 930px
+@mixin footer-md-lg {
+  .footer {
+    &__base {
+      padding: 24px 0 60px;
+    }
+    &__logo {
+      width: 110px;
+    }
+    &__action {
+      a {
+        margin-left: 35px;
+      }
+    }
+  }
+}
+// 750px
+@mixin footer-sm-md {
+  .footer {
+    &__inner {
+      flex-direction: column;
+    }
+    &__general {
+      width: 100%;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    &__action {
+      width: 100%;
+      justify-content: center;
+      a {
+        margin-left: 35px;
+      }
+    }
+  }
+}
+// 540px
+@mixin footer-xsm-sm {
+  .footer {
+    &__logo {
+      width: 128px;
+    }
+    &__action {
+      justify-content: space-between;
+      a {
+        margin-left: 15px;
+      }
+    }
+    &__base {
+      padding: 16px 0 60px;
+    }
+    &__socials {
+      a {
+        margin: 0;
+      }
+    }
+  }
+}

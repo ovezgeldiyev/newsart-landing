@@ -1,0 +1,116 @@
+h1 {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 96px;
+  letter-spacing: 0.02em;
+}
+h2 {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 96px;
+  letter-spacing: 0.02em;
+  span {
+    display: inline-block;
+    background: linear-gradient(
+      238.92deg,
+      #fea588 0%,
+      #dc2996 51.68%,
+      #5f24ff 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+  }
+}
+h3 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+h5 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+  sup {
+    font-size: 14px;
+    line-height: 18px;
+    margin-right: 2px;
+  }
+}
+h6 {
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 16px;
+}
+p {
+  &.big {
+    font-size: 20px;
+    line-height: 32px;
+  }
+  &.sm {
+    font-size: 12px;
+    line-height: 14px;
+  }
+}
+.button {
+  display: inline-block;
+  @include transition;
+  box-sizing: border-box;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.8;
+  }
+  &.primary {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
+    padding: 23px 20px 25px 20px;
+    background: linear-gradient(
+      238.92deg,
+      #fea588 0%,
+      #dc2996 51.68%,
+      #5f24ff 100%
+    );
+    border-radius: 8px;
+  }
+  &.black {
+    padding: 15px 25px;
+
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 8px;
+  }
+  &.uniq {
+    border: 1px solid #dc2996;
+    border-radius: 8px;
+    font-family: $mainFont;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: $white;
+    padding: 16px 20px;
+    background-color: transparent;
+  }
+}
+.anchor {
+  position: relative;
+  top: -80px;
+}
+.main {
+  overflow: hidden;
+}

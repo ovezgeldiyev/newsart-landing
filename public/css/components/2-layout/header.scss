@@ -1,0 +1,164 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 24px 0;
+  transition: 0.3s ease;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    opacity: 0;
+    transition: 0.3s ease;
+    pointer-events: none;
+    img {
+      @include fullImage;
+    }
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 20px 30px rgba(0, 0, 0, 0.2);
+    padding: 18px 0;
+    .header {
+      &__bg {
+        opacity: 1;
+      }
+    }
+  }
+  .auto__container {
+    max-width: unset;
+  }
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    &-buttons {
+      display: none;
+    }
+  }
+  &__logo {
+    width: 33.3%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    img {
+      max-width: 200px;
+      width: 100%;
+      transition: 0.3s ease;
+      &.dark {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        opacity: 0;
+      }
+    }
+  }
+}
+// 1380px
+@mixin header-xxxlg-xxxxlg {
+  .header {
+    &__logo {
+      width: 22%;
+    }
+  }
+}
+// 1023px
+@mixin header-lg-xlg {
+  .header {
+    &__bg {
+      display: none;
+    }
+    &.sticky {
+      position: absolute;
+      box-shadow: unset;
+      transition: unset;
+      .burger {
+        &.uniq {
+          opacity: 1;
+          visibility: visible;
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin header-md-lg {
+  .header {
+    padding: 32px 0 24px;
+    &.sticky {
+      padding: 32px 0 24px;
+    }
+    &__bg {
+      display: none;
+    }
+    &__logo {
+      width: 160px;
+      img {
+        max-width: unset;
+        width: 100%;
+      }
+    }
+    &__inner {
+      &-buttons {
+        display: flex;
+        align-items: center;
+      }
+      &-link {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0.03em;
+        text-transform: capitalize;
+        color: $white;
+        padding: 6px 16px;
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        &:hover {
+          opacity: 1;
+          background: rgba(0, 0, 0, 0.4);
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      &-link {
+        font-size: 12px;
+      }
+    }
+    &__logo {
+      width: 120px;
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

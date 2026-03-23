@@ -1,0 +1,205 @@
+// 1600px
+@include xxxxxlg-xxxxxxlg {
+  // base start
+  // h2 {
+  //   font-size: 70px;
+  //   line-height: 120%;
+  // }
+  h3 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+  body {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  p {
+    // &.big {
+    //   font-size: 18px;
+    //   line-height: 24px;
+    // }
+  }
+  .auto__container {
+    max-width: 1324px;
+  }
+  //  base end
+  //  index start
+  @include hero-xxxxxlg-xxxxxxlg;
+  @include feature-xxxxxlg-xxxxxxlg;
+  @include about-xxxxxlg-xxxxxxlg;
+  @include shape-xxxxxlg-xxxxxxlg;
+  @include price-xxxxxlg-xxxxxxlg;
+  @include faq-xxxxxlg-xxxxxxlg;
+  //  index end
+  @include insights-xxxxxlg-xxxxxxlg;
+}
+// 1440px
+@include xxxxlg-xxxxxlg {
+  // base start
+  // h2 {
+  //   font-size: 60px;
+  // }
+  h3 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+  .auto__container {
+    max-width: 1080px;
+  }
+  // base end
+  // index start
+  @include hero-xxxxlg-xxxxxlg;
+  @include feature-xxxxlg-xxxxxlg;
+  @include insights-xxxxlg-xxxxxlg;
+  @include about-xxxxlg-xxxxxlg;
+  @include shape-xxxxlg-xxxxxlg;
+  @include price-xxxxlg-xxxxxlg;
+  @include faq-xxxxlg-xxxxxlg;
+  // index end
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  // base start
+  // h2 {
+  //   font-size: 50px;
+  // }
+  h3 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  // base end
+  // index start
+  @include hero-xxxlg-xxxxlg;
+  @include insights-xxxlg-xxxxlg;
+  @include feature-xxxlg-xxxxlg;
+  @include about-xxxlg-xxxxlg;
+  @include shape-xxxlg-xxxxlg;
+  @include price-xxxlg-xxxxlg;
+  @include faq-xxxlg-xxxxlg;
+  // index end
+}
+// 1250px
+@include xlg-xxlg-extra {
+}
+// 1180px
+@include xlg-xxlg {
+  @include insights-xlg-xxlg;
+  @include intro-xlg-xxlg;
+}
+// 1025px
+@include lg-xlg {
+  // base start
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  // base end
+  // index start
+  @include intro-lg-xlg;
+  @include feature-lg-xlg;
+  @include about-lg-xlg;
+  @include shape-lg-xlg;
+  @include insights-lg-xlg;
+  @include price-lg-xlg;
+  // index end
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 60px;
+    line-height: 120%;
+  }
+  h2 {
+    font-size: 60px;
+    line-height: 120%;
+  }
+  @include header-md-lg;
+  @include nav-md-lg;
+  // index start
+  @include feature-md-lg;
+  @include about-md-lg;
+  @include shape-md-lg;
+  @include price-md-lg;
+  // index end
+  @include insights-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  // base start
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 50px;
+  }
+  h3 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  @include nav-sm-md;
+  // base end
+  // index start
+  @include hero-sm-md;
+  @include feature-sm-md;
+  @include about-sm-md;
+  @include price-sm-md;
+  @include faq-sm-md;
+  // index end
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  // base start
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 45px;
+  }
+  p {
+    // &.big {
+    //   font-size: 16px;
+    //   line-height: 24px;
+    // }
+  }
+  // base end
+  // index start
+  @include hero-sm-md-extra;
+  @include feature-sm-md-extra;
+  // index end
+  @include insights-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+  h2 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  // index start
+  @include intro-xsm-sm;
+  @include hero-xsm-sm;
+  @include about-xsm-sm;
+  // index end
+  @include faq-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  // index start
+  @include hero-xxsm-xsm;
+  // index end
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include insights-xxxsm-xxsm;
+}
